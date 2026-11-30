@@ -38,22 +38,22 @@ Total: **34,499** lines of code across **236** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,406 · **Forks**: 214 · **Open issues**: 76 · **Contributors**: 25
+- **Stars**: 2,406 · **Forks**: 214 · **Open issues**: 80 · **Contributors**: 25
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 13 · **Open PRs**: 27 · **Closed issues**: 37 · **Open issues**: 39 · **Commits**: 143
+- **Releases**: 13 · **Merged PRs**: 13 · **Open PRs**: 27 · **Closed issues**: 37 · **Open issues**: 43 · **Commits**: 143
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 1 | 1 | 6 | 0 |
-| last60d | 2026-09-30 | 1 | 1 | 4 | 3 | 9 | 18 |
-| 90d | 2026-08-31 | 2 | 1 | 7 | 8 | 13 | 30 |
-| last180d | 2026-06-02 | 13 | 5 | 22 | 29 | 24 | 98 |
-| 360d | 2025-12-04 | 13 | 13 | 27 | 37 | 39 | 128 |
-| last720d | 2024-12-09 | 13 | 13 | 27 | 37 | 39 | 143 |
+| 30d | 2026-10-31 | 0 | 0 | 1 | 1 | 10 | 0 |
+| last60d | 2026-10-01 | 1 | 1 | 4 | 3 | 13 | 17 |
+| 90d | 2026-09-01 | 2 | 1 | 7 | 8 | 17 | 30 |
+| last180d | 2026-06-03 | 13 | 5 | 22 | 29 | 28 | 98 |
+| 360d | 2025-12-05 | 13 | 13 | 27 | 37 | 43 | 128 |
+| last720d | 2024-12-10 | 13 | 13 | 27 | 37 | 43 | 143 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for openwolf lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:30:06Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:48:04Z._
